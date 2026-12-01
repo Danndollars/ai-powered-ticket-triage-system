@@ -1,0 +1,52 @@
+[
+  {
+    "id": "kb_1",
+    "title": "How to Reset Your Smart Home Hub",
+    "content": "To reset your SmartNest Home Hub, press and hold the reset button on the back of the device for 10 seconds until the LED light flashes red. Wait 2 minutes for the hub to reboot. After rebooting, open the SmartNest mobile app and follow the on-screen setup instructions to reconnect your devices."
+  },
+  {
+    "id": "kb_2",
+    "title": "Wi-Fi Connectivity Troubleshooting",
+    "content": "If your SmartNest devices are offline, first verify that your Wi-Fi router is connected to the internet. Ensure the hub is within 30 feet of the router and connected to a 2.4GHz network. Restart both the router and the SmartNest Hub. If the issue persists, remove the device from the app and pair it again."
+  },
+  {
+    "id": "kb_3",
+    "title": "How to Add a New Smart Device",
+    "content": "Open the SmartNest app and navigate to Devices > Add Device. Select the device category and power on the new device. Ensure Bluetooth is enabled on your phone. The app will automatically scan for nearby devices. Once detected, follow the pairing instructions to complete setup."
+  },
+  {
+    "id": "kb_4",
+    "title": "Subscription Plan Features",
+    "content": "The SmartNest Basic Plan includes support for up to 10 connected devices and standard automation routines. The Premium Plan supports unlimited devices, advanced AI automations, cloud video storage for 30 days, and priority customer support."
+  },
+  {
+    "id": "kb_5",
+    "title": "Password Reset Instructions",
+    "content": "To reset your SmartNest account password, go to the login page and click 'Forgot Password'. Enter your registered email address and submit the request. A password reset link will be sent to your inbox. The link expires after 15 minutes for security reasons."
+  },
+  {
+    "id": "kb_6",
+    "title": "How to Create Automation Routines",
+    "content": "Automation routines can be created from the Automations tab in the SmartNest app. Select 'Create Routine', choose a trigger such as time, motion detection, or temperature, then add one or more actions like turning on lights or adjusting the thermostat. Save the routine to activate it."
+  },
+  {
+    "id": "kb_7",
+    "title": "Firmware Update Process",
+    "content": "SmartNest devices automatically check for firmware updates every 24 hours. To manually update a device, open the app, select the device, and tap 'Firmware Update'. Ensure the device remains powered on during the update process to avoid interruptions."
+  },
+  {
+    "id": "kb_8",
+    "title": "Camera Recording Storage Limits",
+    "content": "Free users receive 24 hours of cloud recording storage for SmartNest cameras. Premium subscribers receive 30 days of cloud storage. Once the storage limit is reached, older recordings are automatically deleted unless manually archived."
+  },
+  {
+    "id": "kb_9",
+    "title": "How to Enable Two-Factor Authentication",
+    "content": "To enable two-factor authentication, go to Account Settings > Security > Two-Factor Authentication. Choose either SMS verification or authenticator app verification. Follow the prompts to verify your device and activate additional account protection."
+  },
+  {
+    "id": "kb_10",
+    "title": "Refund and Return Policy",
+    "content": "SmartNest products can be returned within 30 days of delivery if they are in original condition and packaging. Refunds are processed within 5 to 7 business days after the returned item is inspected. Subscription fees are non-refundable after the billing cycle has started."
+  }
+]
